@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*
+
+# Data (large or sensitive datasets stay out of the repo)
+data/
+*.evtx
+*.pcap
+
+# Local / OS
+.DS_Store
+Thumbs.db
+.venv/
+__pycache__/
+.idea/
+.vscode/
