@@ -21,11 +21,11 @@ This lab tackles them with data engineering practices: open table formats, a com
 
 | Project | Goal | Status |
 |---|---|---|
-| [A. Security lakehouse](projects/a-security-lakehouse/) | End-to-end pipeline: ingestion → OCSF → Iceberg → SQL queries → Sigma detections in CI → ATT&CK coverage | ⚪ Planned |
-| [B. Log source health](projects/b-log-source-health/) | Detect silent sources, delays and volume drops automatically | ⚪ Planned |
-| [C. Full attack chain](projects/c-attack-chain/) | Replay initial access → privilege escalation → lateral movement → exfiltration, and detect every step | ⚪ Planned |
-| [D. Sensitive data & lineage](projects/d-sensitive-data-lineage/) | Find PII (Presidio), propagate tags through lineage (OpenLineage, dbt), report who accesses what | ⚪ Planned |
-| [E. Secure RAG pipeline](projects/e-secure-rag/) | Permission-aware retrieval, prompt injection detection, traceability | ⚪ Optional |
+| A. Security lakehouse | End-to-end pipeline: ingestion → OCSF → Iceberg → SQL queries → Sigma detections in CI → ATT&CK coverage | ⚪ Planned |
+| B. Log source health | Detect silent sources, delays and volume drops automatically | ⚪ Planned |
+| C. Full attack chain | Replay initial access → privilege escalation → lateral movement → exfiltration, and detect every step | ⚪ Planned |
+| D. Sensitive data & lineage | Find PII (Presidio), propagate tags through lineage (OpenLineage, dbt), report who accesses what | ⚪ Planned |
+| E. Secure RAG pipeline | Permission-aware retrieval, prompt injection detection, traceability | ⚪ Optional |
 
 ## Target architecture
 
